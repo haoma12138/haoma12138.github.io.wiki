@@ -5,4 +5,6 @@
 
 ```
 我不知道
+import haoma
+haoma.play()
 ```
